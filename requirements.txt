@@ -1,0 +1,5 @@
+google-genai>=2.34,<3
+python-dotenv>=1,<2
+SpeechRecognition[audio]>=3.14,<4
+gTTS>=2.5,<3
+pygame-ce>=2.5,<3

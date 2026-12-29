@@ -1,0 +1,10 @@
+-r requirements.txt
+pytest>=8,<10
+PyAutoGUI>=0.9.54
+PyGetWindow>=0.0.9
+pywinauto>=0.6.9
+pywin32>=306
+Pillow>=12.1
+PyScreeze>=1.0.1
+opencv-python-headless>=4.10
+numpy>=2
